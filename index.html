@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristian Ruiz | Java Full Stack Developer</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Line Awesome Icons -->
+    <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+
+    <!-- Google Fonts: Bai Jamjuree y Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container flex-lg-column">
+        <a class="navbar-brand mx-lg-auto mb-lg-4" href="#Home">
+            <span class="h3 fw-bold d-block d-lg-none">Cristian Ruiz</span>
+            <img src="./images/foto de portafolio.jpeg" class="d-none d-lg-block rounded-circle" alt="Cristian Ruiz Ortega">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>   
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto flex-lg-column text-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#Home">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Services">Habilidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Work">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#About">Trayectoria</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cont">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cv">CV</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- //NAVBAR -->
+
+    <!-- CONTENT WRAPPER -->
+    <div id="content-wrapper">
+
+      <!-- HOME / SOBRE MÍ -->
+      <section id="Home" class="full-heigth px-lg-5">
+        <div class="container">
+          <div class="row align-items-center gy-4">
+            
+            <!-- Columna izquierda: Presentación -->
+            <div class="col-lg-7">
+              <h1 class="display-4 fw-bold" data-aos="fade-up">Hola, 
+                <span class="text-brand">Soy Cristian Ruiz Ortega</span>
+              </h1>
+              <p class="lead text-justify mt-2 mb-4" data-aos="fade-up" data-aos-delay="300">
+                Desarrollador Java Full Stack con formación en Ingeniería Mecánica Automotriz. Combino una sólida base técnica en Java, Spring Boot, MySQL y JavaScript con una mentalidad analítica enfocada en calidad y resolución de problemas.
+              </p>
+              <div data-aos="fade-up" data-aos-delay="600">
+                <a href="#Work" class="btn btn-brand me-3">Ver proyectos</a>
+                <a href="https://www.linkedin.com/in/ristian-ruiz-ortega/" target="_blank" rel="noopener noreferrer" class="btn me-2" aria-label="LinkedIn">
+                  <i class="lab la-linkedin fs-4"></i>
+                </a>
+                <a href="https://github.com/ruisc021-droid" target="_blank" rel="noopener noreferrer" class="btn" aria-label="GitHub">
+                  <i class="lab la-github fs-4"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna derecha: Bloque de código rotativo -->
+            <div class="col-lg-5" data-aos="fade-left" data-aos-delay="400">
+              <div class="code-window shadow-lg overflow-hidden">
+                <div class="code-slider">
+
+                  <!-- Slide 1: Java -->
+                  <div class="code-slide">
+                    <div class="code-header">
+                      <span class="code-dot" style="background-color: #e06c75;"></span>
+                      <span class="code-dot" style="background-color: #e5c07b;"></span>
+                      <span class="code-dot" style="background-color: #98c379;"></span>
+                      <small class="ms-2 text-white-50">DeveloperController.java</small>
+                    </div>
+                    <pre class="p-4 mb-0"><code><span class="code-annotation">@RestController</span>
+<span class="code-keyword">public class</span> <span class="code-class">CristianRuiz</span> {
+
+  <span class="code-keyword">private final</span> String role = <span class="code-string">"Java Full Stack"</span>;
+  <span class="code-keyword">private final</span> String[] stack = {
+    <span class="code-string">"Java"</span>, <span class="code-string">"Spring Boot"</span>,
+    <span class="code-string">"MySQL"</span>, <span class="code-string">"JavaScript"</span>
+  };
+
+  <span class="code-annotation">@GetMapping</span>(<span class="code-string">"/status"</span>)
+  <span class="code-keyword">public</span> String <span class="code-method">getStatus</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">"Listo para construir!"</span>;
+  }
+}</code></pre>
+                  </div>
+
+                  <!-- Slide 2: JavaScript -->
+                  <div class="code-slide">
+                    <div class="code-header">
+                      <span class="code-dot" style="background-color: #e06c75;"></span>
+                      <span class="code-dot" style="background-color: #e5c07b;"></span>
+                      <span class="code-dot" style="background-color: #98c379;"></span>
+                      <small class="ms-2 text-white-50">portfolio.js</small>
+                    </div>
+                    <pre class="p-4 mb-0"><code><span class="code-keyword">const</span> <span class="code-class">developer</span> = {
+  nombre: <span class="code-string">"Cristian Ruiz"</span>,
+  rol: <span class="code-string">"Java Full Stack"</span>,
+  habilidades: [<span class="code-string">"ES6+"</span>, <span class="code-string">"DOM"</span>, <span class="code-string">"APIs"</span>]
+};
+
+<span class="code-keyword">const</span> <span class="code-method">iniciarProyecto</span> = <span class="code-keyword">async</span> () =&gt; {
+  <span class="code-keyword">const</span> res = <span class="code-keyword">await</span> fetch(<span class="code-string">"/api/status"</span>);
+  console.log(<span class="code-string">"Frontend conectado!"</span>);
+};
+
+<span class="code-method">iniciarProyecto</span>();</code></pre>
+                  </div>
+
+                  <!-- Slide 3: HTML5 -->
+                  <div class="code-slide">
+                    <div class="code-header">
+                      <span class="code-dot" style="background-color: #e06c75;"></span>
+                      <span class="code-dot" style="background-color: #e5c07b;"></span>
+                      <span class="code-dot" style="background-color: #98c379;"></span>
+                      <small class="ms-2 text-white-50">index.html</small>
+                    </div>
+                    <pre class="p-4 mb-0"><code><span class="code-keyword">&lt;!DOCTYPE html&gt;</span>
+<span class="code-keyword">&lt;section</span> <span class="code-annotation">id</span>=<span class="code-string">"portfolio"</span><span class="code-keyword">&gt;</span>
+  <span class="code-keyword">&lt;header&gt;</span>
+    <span class="code-keyword">&lt;h1&gt;</span>Cristian Ruiz Ortega<span class="code-keyword">&lt;/h1&gt;</span>
+    <span class="code-keyword">&lt;p&gt;</span>UI Responsiva &amp; Accesible<span class="code-keyword">&lt;/p&gt;</span>
+  <span class="code-keyword">&lt;/header&gt;</span>
+
+  <span class="code-keyword">&lt;main</span> <span class="code-annotation">class</span>=<span class="code-string">"container"</span><span class="code-keyword">&gt;</span>
+    <span class="code-comment">&lt;!-- HTML5 + CSS3 + Bootstrap 5 --&gt;</span>
+  <span class="code-keyword">&lt;/main&gt;</span>
+<span class="code-keyword">&lt;/section&gt;</span></code></pre>
+                  </div>
+
+                  <!-- Slide 4: MySQL -->
+                  <div class="code-slide">
+                    <div class="code-header">
+                      <span class="code-dot" style="background-color: #e06c75;"></span>
+                      <span class="code-dot" style="background-color: #e5c07b;"></span>
+                      <span class="code-dot" style="background-color: #98c379;"></span>
+                      <small class="ms-2 text-white-50">schema.sql</small>
+                    </div>
+                    <pre class="p-4 mb-0"><code><span class="code-keyword">CREATE TABLE</span> <span class="code-class">proyectos</span> (
+  id <span class="code-keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,
+  nombre <span class="code-keyword">VARCHAR</span>(100) <span class="code-keyword">NOT NULL</span>,
+  stack <span class="code-keyword">VARCHAR</span>(150)
+);
+
+<span class="code-keyword">SELECT</span> nombre, stack
+<span class="code-keyword">FROM</span> <span class="code-class">proyectos</span>
+<span class="code-keyword">WHERE</span> estado = <span class="code-string">'PRODUCCION'</span>
+<span class="code-keyword">ORDER BY</span> id <span class="code-keyword">DESC</span>;</code></pre>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- //HOME -->
+
+      <!-- SERVICES / HABILIDADES -->
+      <section id="Services" class="full-heigth px-lg-5">
+        <div class="container">
+          <div class="row pb-4" data-aos="fade-up">
+            <div class="col-lg-8">
+              <h6 class="text-brand text-uppercase">Habilidades</h6>
+              <h1>Stack Técnico y Especialidades</h1>
+            </div>
+          </div>
+
+          <div class="row gy-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="services p-4 bg-base rounded-4 shadow-effect h-100">
+                <div class="iconbox rounded-4">
+                  <i class="las la-server"></i>
+                </div>
+                <h4 class="mt-4 mb-2">Backend & Bases de Datos</h4>
+                <p>Desarrollo de APIs RESTful robustas y seguras con Java, Spring Boot, diseño relacional y consultas optimizadas en MySQL y SQL.</p>
+                <a href="#Work" class="link-custom">Ver proyectos</a>
+              </div>
+            </div>
+
+            
+
+
+
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+              <div class="services p-4 bg-base rounded-4 shadow-effect h-100">
+                <div class="iconbox rounded-4">
+                  <i class="las la-laptop-code"></i>
+                </div>
+                <h4 class="mt-4 mb-2">Desarrollo Frontend</h4>
+                <p>Creación de interfaces responsivas e interactivas utilizando HTML5, CSS3, Bootstrap 5, JavaScript y prototipado en Figma.</p>
+                <a href="#Work" class="link-custom">Ver proyectos</a>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
+              <div class="services p-4 bg-base rounded-4 shadow-effect h-100">
+                <div class="iconbox rounded-4">
+                  <i class="las la-project-diagram"></i>
+                </div>
+                <h4 class="mt-4 mb-2">Metodologías & Calidad</h4>
+                <p>Control de versiones con Git/GitHub, gestión ágil bajo Scrum y Jira, respaldado por experiencia industrial en control de calidad.</p>
+                <a href="#About" class="link-custom">Ver trayectoria</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-5" data-aos="fade-up" data-aos-delay="800">
+            <div class="col-12">
+              <h5 class="text-brand text-uppercase mb-3">Habilidades Blandas</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="bg-base px-3 py-2 rounded-pill border">Trabajo en equipo</span>
+                <span class="bg-base px-3 py-2 rounded-pill border">Comunicación</span>
+                <span class="bg-base px-3 py-2 rounded-pill border">Liderazgo (Scrum)</span>
+                <span class="bg-base px-3 py-2 rounded-pill border">Resolución de problemas</span>
+                <span class="bg-base px-3 py-2 rounded-pill border">Adaptabilidad</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>  
+      <!-- //SERVICES -->
+    
+      
+
+    <!-- WORK / PROYECTOS -->
+<section id="Work" class="full-heigth px-lg-5">
+  <div class="container-fluid">
+    <div class="row pb-4" data-aos="fade-up">
+      <div class="col-lg-8">
+        <h6 class="text-brand text-uppercase">Proyectos</h6>
+        <h1>Mis Desarrollos Recientes</h1>
+      </div>
+    </div>
+
+    <!-- Inicio del Carrusel -->
+    <div id="proyectosCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up">
+      
+      <!-- Indicadores inferiores -->
+      <div class="carousel-indicators" style="bottom: -40px;">
+        <button type="button" data-bs-target="#proyectosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#proyectosCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#proyectosCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#proyectosCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      </div>
+
+      <!-- Contenedor de diapositivas -->
+      <div class="carousel-inner pb-3">
+        
+        <!-- Diapositiva 1 (Activa) -->
+        <div class="carousel-item active">
+          <div class="row gy-4">
+            <!-- Tarjeta 1 -->
+            <div class="col-md-6">
+              <div class="card-custom rounded-4 bg-base shadow-effect h-100 d-flex flex-column">
+                <div class="card-custom-image rounded-4">
+                  <img class="rounded-4" src="./images/Ajolote & Grulla.jpeg" alt="Ajolote & Grulla">
+                </div>
+                <div class="card-custom-content p-4 d-flex flex-column flex-grow-1">
+                  <!-- Metadatos superiores (Tipo y Fecha) -->
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="project-tag project-tag-main">AJOLOTE & GRULLA </span>
+                    <span class="project-date">Octubre 2026</span>
+                  </div>
+
+                  <h4>E-commerce </h4>
+                  <p class="flex-grow-1">Diseño y desarrollo de una plataforma 
+                    e-commerce interactiva enfocada en la experiencia de usuario 
+                    (UX/UI). Implementé la conexión a bases de datos relacionales 
+                    utilizando Java y MySQL, asegurando una arquitectura robusta, 
+                    integridad en la gestión de datos y un soporte fluido para las operaciones del backend.</p>
+                  
+                  <!-- Botoncitos / Badges de Tecnologías -->
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">Bootstrap 5</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Java</span>
+                    <span class="tech-badge">MySQL</span>
+                  </div>
+
+                  <div>
+                    <a href="#" class="link-custom">Ver repositorio</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="col-md-6">
+              <div class="card-custom rounded-4 bg-base shadow-effect h-100 d-flex flex-column">
+                <div class="card-custom-image rounded-4">
+                  <img class="rounded-4" src="./images/ritmo.jpeg" alt="Aplicación Web Hackathon">
+                </div>
+                <div class="card-custom-content p-4 d-flex flex-column flex-grow-1">
+                  <!-- Metadatos superiores (Hackathon con otro color) -->
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="project-tag project-tag-hackathon">HACKATÒN</span>
+                    <span class="project-date">Octubre 2026</span>
+                  </div>
+
+                  <h4>E-commerce Deportivo</h4>
+                  <p class="flex-grow-1">Participación estratégica en un entorno 
+                    ágil Scrum para el desarrollo del frontend de un e-commerce 
+                    deportivo. Coordiné eficazmente con el equipo multidisciplinario, 
+                    cumpliendo rigurosamente con los sprints establecidos y garantizando 
+                    entregas puntuales y de alta calidad técnica bajo estándares de la industria.</p>
+                  
+                  <!-- Botoncitos / Badges de Tecnologías -->
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">Bootstrap 5</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Scrum / Jira</span>
+                  </div>
+
+                  <div>
+                    <a href="#" class="link-custom">Ver detalles</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Diapositiva 2 -->
+        <div class="carousel-item">
+          <div class="row gy-4">
+            <div class="col-md-6">
+              <div class="card-custom rounded-4 bg-base shadow-effect h-100 d-flex flex-column">
+                <div class="card-custom-image rounded-4">
+                  <img class="rounded-4" src="./images/hackaton2.jpeg" alt="Proyecto 3">
+                </div>
+                <div class="card-custom-content p-4 d-flex flex-column flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="project-tag project-tag-hackathon">HACKATÒN 2</span>
+                    <span class="project-date">12 de Octubre</span>
+                  </div>
+
+                  <h4>Agenda Telefonica</h4>
+                  <p class="flex-grow-1">Arquitectura e implementación de un sistema 
+                    de gestión basado en Programación Orientada a Objetos (POO). 
+                    Desarrollé las clases fundamentales como Persona y Contacto,
+                     asegurando un código limpio, modular, altamente escalable y eficiente 
+                     para la manipulación de información del sistema.</p>
+                  
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-badge">Java</span>
+                    <span class="tech-badge">POO</span>
+                    <span class="tech-badge">Intellij</span>
+                    <span class="tech-badge">Git</span>
+                  </div>
+
+                  <div>
+                    <a href="#" class="link-custom">Ver repositorio</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card-custom rounded-4 bg-base shadow-effect h-100 d-flex flex-column">
+                <div class="card-custom-image rounded-4">
+                  <img class="rounded-4" src="./images/laboratorios.jpeg" alt="Proyecto 4">
+                </div>
+                <div class="card-custom-content p-4 d-flex flex-column flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="project-tag project-tag-main">Laboratorios</span>
+                    <span class="project-date">Lo que aprendi</span>
+                  </div>
+
+                  <h4>Laboratorios</h4>
+                  <p class="flex-grow-1">Conjunto exhaustivo de proyectos prácticos
+                     y laboratorios desarrollados durante el bootcamp de Generation México. 
+                     Aplicación continua de buenas prácticas y dominio de tecnologías clave del 
+                     stack web como HTML5, CSS3 y JavaScript, además del control de versiones con
+                      Git y GitHub para la entrega de interfaces modernas y optimizadas.</p>
+                  
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                  </div>
+
+                  <div>
+                    <a href="#" class="link-custom">Ver repositorio</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+  
+      </div>
+
+      <!-- Controles de navegación (Anterior / Siguiente) -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#proyectosCarousel" data-bs-slide="prev" style="width: 5%;">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#proyectosCarousel" data-bs-slide="next" style="width: 5%;">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+
+    </div>
+  </div>
+</section>
+      <!-- //WORK --> 
+         
+      <!-- ABOUT / TRAYECTORIA -->
+      <section id="About" class="full-heigth px-lg-5">
+        <div class="container">
+          <div class="row pb-4" data-aos="fade-up">
+            <div class="col-lg-8">
+              <h6 class="text-brand text-uppercase">Trayectoria</h6>
+              <h1>Educación y Experiencia</h1>
+            </div>
+          </div>
+
+          <div class="row gy-4">
+            <!-- Columna Educación -->
+            <div class="col-lg-6">
+              <h3 class="mb-4" data-aos="fade-up" data-aos-delay="200">Educación</h3>
+              <div class="row gy-4">
+                <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Desarrollador Java Full Stack Jr.</h5>
+                    <p class="text-brand mb-2">Generation México | 2026</p>
+                    <p class="mb-0">Formación intensiva en Java, Spring Boot, MySQL, JavaScript, HTML5, CSS3, Bootstrap 5, Git y metodologías ágiles Scrum.</p>
+                  </div>
+                </div>
+
+                <div class="col-12" data-aos="fade-up" data-aos-delay="400">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Formación en Inteligencia Artificial</h5>
+                    <p class="text-brand mb-2">Centro Público de Formación en IA (INFOTEC) | 2026</p>
+                    <p class="mb-0">Capacitación especializada en fundamentos de inteligencia artificial aplicada al desarrollo de software.</p>
+                  </div>
+                </div>
+
+                <div class="col-12" data-aos="fade-up" data-aos-delay="500">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Ingeniería Mecánica Automotriz</h5>
+                    <p class="text-brand mb-2">Universidad Politécnica de Pachuca (UPP)</p>
+                    <p class="mb-0">Enfoque industrial en diseño, procesos de manufactura y control de calidad.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+           
+            <!-- Columna Experiencia -->
+            <div class="col-lg-6">
+              <h3 class="mb-4" data-aos="fade-up" data-aos-delay="200">Experiencia</h3>
+              <div class="row gy-4">
+                <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Proyecto de Infraestructura Tren AIFA</h5>
+                    <p class="text-brand mb-2">Secretaría de la Defensa Nacional (SEDENA) | 2026</p>
+                    <p class="mb-0">Participación técnica y operativa en procesos de seguimiento y control dentro del proyecto ferroviario.</p>
+                  </div>
+                </div>
+
+                <div class="col-12" data-aos="fade-up" data-aos-delay="400">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Operaciones y Logística</h5>
+                    <p class="text-brand mb-2">Duramax | 2025</p>
+                    <p class="mb-0">Supervisé líneas de producción y a su personal, asegurando el cumplimiento de estándares de calidad y metas operativa.</p>
+                  </div>
+                </div>
+
+                <div class="col-12" data-aos="fade-up" data-aos-delay="500">
+                  <div class="bg-base p-4 rounded-4 shadow-effect">
+                    <h5>Procesos Industriales y Calidad</h5>
+                    <p class="text-brand mb-2">Maquinados y Estampados Nacionales Automotrices (MAENA) | 2025</p>
+                    <p class="mb-0">Control de calidad, supervisión de estándares y mejora continua en el sector automotriz.</p>
+                  </div>
+                </div>
+              </div>   
+            </div>
+          </div>
+        </div>
+      </section> 
+      <!-- //ABOUT --> 
+
+      <!-- CONTACT / CONTACTO -->
+      <section id="cont" class="full-heigth px-lg-5">
+        <div class="container">
+          <div class="row justify-content-center text-center pb-4" data-aos="fade-up">
+            <div class="col-lg-8 pb-4">
+              <h6 class="text-white-50 text-uppercase">Contacto</h6>
+              <h1>¿Hablamos?</h1>
+            </div>
+
+            <div class="col-lg-8">
+              <form action="#" class="row g-lg-3 gy-3">
+                <div class="form-group col-md-6">
+                  <input type="text" class="form-control" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="form-group col-md-6">
+                  <input type="email" class="form-control" placeholder="Tu correo electrónico" required>
+                </div>
+
+                <div class="form-group col-md-12">
+                  <input type="text" class="form-control" placeholder="Asunto" required>
+                </div>
+
+                <div class="form-group col-md-12">
+                  <textarea rows="4" class="form-control" placeholder="Escribe tu mensaje..." required></textarea>
+                </div>
+
+                <div class="form-group col-md-12 d-grid">
+                  <button type="submit" class="btn btn-brand">Enviar mensaje</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- //CONTACT -->
+
+      <!-- CV SECTION -->
+      <section id="cv" class="px-lg-5 py-5">
+        <div class="container">
+          <div class="row align-items-center bg-base p-4 p-lg-5 rounded-4 shadow-effect" data-aos="fade-up">
+            <div class="col-lg-8">
+              <h6 class="text-brand text-uppercase">Currículum Vitae</h6>
+              <h3 class="mb-2">¿Quieres conocer más detalles sobre mi perfil?</h3>
+              <p class="mb-lg-0">Revisa mi CV actualizado en formato PDF con mi experiencia técnica y proyectos.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="./Cristian Ruiz Ortega (4).pdf" target="_blank" class="btn btn-brand">
+                <i class="las la-file-pdf me-2"></i>Ver CV
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- //CV SECTION -->
+
+    </div>
+    <!-- //CONTENT WRAPPER -->
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JavaScript -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <!-- Tu archivo JS principal -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

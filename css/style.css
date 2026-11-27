@@ -1,0 +1,408 @@
+:root {
+    /* Fondos claros: Blanco hueso y arena suave */
+    --color-body: #fdfaf5;      /* Blanco hueso súper limpio (Fondo principal) */
+    --color-base: #f4efe8;      /* Arena claro sutil (Tarjetas y contenedores) */
+    --color-base2: #382522;     /* Café espresso oscuro (Barra lateral) */
+
+    /* Textos oscuros para máxima legibilidad */
+    --color-heading: #1c1311;   /* Café casi negro (Títulos principales) */
+    --color-text: #463633;      /* Café tierra medio (Párrafos y textos generales) */
+
+    /* Acentos vintage elegantes */
+    --color-brand: #8c2d19;     /* Terracota (Botones y palabras clave) */
+    --color-brand2: #4d0e12;    /* Vino tinto profundo (Hover y detalles) */
+
+    /* Estructura y tipografía */
+    --sidbar-width: 240px;
+    --font-base: "Bai Jamjuree", sans-serif;
+}
+
+body {
+    background-color: var(--color-body);
+    color: var(--color-text);
+    font-family: var(--font-base);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-heading);
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text);
+    transition: all 0.4s ease;
+}
+
+a:hover {
+    color: var(--color-brand);
+}
+
+img {
+    width: 100%;
+}
+
+.text-brand {
+    color: var(--color-brand); 
+}
+
+.bg-base {
+    background-color: var(--color-base);
+    border: 1px solid rgba(56, 37, 34, 0.12);
+}
+
+.full-heigth {
+    min-height: 100vh;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    border-bottom: 1px solid rgba(56, 37, 34, 0.12);
+}
+
+.shadow-effect {
+    transition: all 0.5s;
+}
+
+.shadow-effect:hover {
+    box-shadow: -6px 6px 0 0 var(--color-brand);
+}
+
+/* ICONOS */
+.iconbox { 
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    background-color: var(--color-brand);
+    color: var(--color-body);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--color-base2);
+}
+
+.navbar-brand img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.navbar .nav-link {
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-body);
+    opacity: 0.75;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--color-body);
+    opacity: 1;
+}
+
+@media (min-width: 992px) {
+    .navbar {
+        min-height: 100vh;
+        width: var(--sidbar-width);
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background: linear-gradient(rgba(24, 28, 32, 0.68), rgba(24, 28, 32, 0.78)), url('../images/old2.jpg');
+        background-size: cover;
+        background-position: center;
+        justify-content: space-between;
+    }
+
+    /* Content wrapper */
+    #content-wrapper {
+        padding-left: var(--sidbar-width);
+    }
+}
+
+/* BLOQUE DE CÓDIGO HERO */
+.code-window {
+    background-color: var(--color-heading);
+    color: var(--color-base);
+    border: 1px solid rgba(140, 45, 25, 0.4);
+    border-radius: 16px;
+    font-family: 'Fira Code', monospace;
+    transition: all 0.4s ease;
+}
+
+.code-window:hover {
+    box-shadow: -8px 8px 0 0 var(--color-brand);
+    transform: translateY(-4px);
+}
+
+.code-header {
+    background-color: rgba(0, 0, 0, 0.25);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+}
+
+.code-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    margin-right: 7px;
+    display: inline-block;
+}
+
+.code-window pre {
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.code-annotation { color: #d19a66; }
+.code-keyword    { color: #e06c75; }
+.code-class      { color: #e5c07b; }
+.code-string     { color: #98c379; }
+.code-method     { color: #61afef; }
+.code-comment    { color: #7f848e; font-style: italic; }
+
+/* CARRUSEL AUTOMÁTICO DE CÓDIGO (5s por bloque = 20s total) */
+.code-slider {
+    position: relative;
+    min-height: 365px;
+}
+
+.code-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    animation: codeCarousel 20s infinite;
+}
+
+.code-slide:nth-child(1) { animation-delay: 0s; }
+.code-slide:nth-child(2) { animation-delay: 5s; }
+.code-slide:nth-child(3) { animation-delay: 10s; }
+.code-slide:nth-child(4) { animation-delay: 15s; }
+
+/* Pausa el carrusel al pasar el cursor encima */
+.code-window:hover .code-slide {
+    animation-play-state: paused;
+}
+
+@keyframes codeCarousel {
+    0% {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(6px);
+    }
+    3%, 22% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    25%, 100% {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-6px);
+    }
+}
+
+/* BOTONES */
+.btn {
+    padding: 12px 28px;
+    font-weight: 700;
+}
+
+.btn-brand {
+    background-color: var(--color-brand);
+    border-color: var(--color-brand);
+    color: var(--color-body);
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: var(--color-brand2);
+    border-color: var(--color-brand2);
+    color: var(--color-body);
+}
+
+/* ENLACES CON SUBRAYADO ANIMADO */
+.link-custom {
+    font-weight: 700;
+    position: relative;
+    color: var(--color-brand);
+}
+
+.link-custom::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: var(--color-brand2);
+    position: absolute;
+    left: 0;
+    top: 110%;
+    transition: all 0.4s;
+}
+
+.link-custom:hover::after {
+    width: 100%;
+}
+
+/* TARJETAS PERSONALIZADAS */
+.card-custom .card-custom-image {
+    overflow: hidden;
+}
+
+.card-custom .card-custom-image img {
+    transition: all 0.4s ease;
+}
+
+.card-custom:hover .card-custom-image img {
+    transform: scale(1.1);    
+}
+
+/* CONTACTO */
+#cont .container {
+    background: linear-gradient(rgba(24, 28, 32, 0.68), rgba(24, 28, 32, 0.78)), url('../images/old5.jfif');
+    background-size: cover;
+    background-position: center;
+    padding: 3rem 1.5rem;
+    border-radius: 15px;
+}
+
+#cont .container h1 {
+    color: #ffffff;
+}
+
+#cont .form-control {
+    background-color: rgba(253, 250, 245, 0.92);
+    border: 1px solid transparent;
+    color: var(--color-heading);
+    padding: 12px 16px;
+}
+
+#cont .form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--color-brand);
+    box-shadow: none;
+}
+
+.text-justify {
+    text-align: justify;
+}
+/* =========================================
+   CARRUSEL DE PROYECTOS Y ETIQUETAS
+   ========================================= */
+
+/* Espacio inferior para que quepan las flechas y los puntos */
+#proyectosCarousel {
+    padding-bottom: 65px;
+}
+
+/* Botones de navegación (Anterior / Siguiente) abajo a los lados */
+#proyectosCarousel .carousel-control-prev,
+#proyectosCarousel .carousel-control-next {
+    top: auto;
+    bottom: 0;
+    width: 44px;
+    height: 44px;
+  
+    border-radius: 50%;
+    opacity: 1;
+    transition: all 0.3s ease;
+
+}
+
+#proyectosCarousel .carousel-control-prev {
+    left: calc(50% - 110px);
+}
+
+#proyectosCarousel .carousel-control-next {
+    right: calc(50% - 110px);
+}
+
+#proyectosCarousel .carousel-control-prev:hover,
+#proyectosCarousel .carousel-control-next:hover {
+    background-color: var(--color-brand2);
+    transform: translateY(-2px);
+}
+
+#proyectosCarousel .carousel-control-prev-icon,
+#proyectosCarousel .carousel-control-next-icon {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+/* Indicadores (puntos) centrados entre las dos flechas */
+#proyectosCarousel .carousel-indicators {
+    bottom: 6px;
+    margin-bottom: 0;
+}
+
+#proyectosCarousel .carousel-indicators [data-bs-target] {
+    background-color: var(--color-brand);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    margin: 0 5px;
+}
+
+/* Etiquetas superiores (Proyecto / Hackathon / 101 Labs) */
+.project-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+    border-radius: 50px;
+    text-transform: uppercase;
+}
+
+.project-tag-main {
+    background-color: rgba(140, 45, 25, 0.12);
+    color: var(--color-brand);
+    border: 1px solid rgba(140, 45, 25, 0.3);
+}
+
+.project-tag-hackathon {
+    background-color: rgba(25, 135, 84, 0.14);
+    color: #146c43;
+    border: 1px solid rgba(20, 108, 67, 0.3);
+}
+
+.project-tag-personal {
+    background-color: rgba(56, 37, 34, 0.12);
+    color: var(--color-base2);
+    border: 1px solid rgba(56, 37, 34, 0.25);
+}
+
+/* Fecha del proyecto */
+.project-date {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+/* Botoncitos / Badges de Tecnologías */
+.tech-badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 8px;
+    background-color: var(--color-body);
+    color: var(--color-heading);
+    border: 1px solid rgba(56, 37, 34, 0.18);
+    transition: all 0.25s ease;
+}
+
+.tech-badge:hover {
+    background-color: var(--color-brand);
+    color: var(--color-body);
+    border-color: var(--color-brand);
+    transform: translateY(-2px);
+}
